@@ -16,8 +16,8 @@ Teams verify images and servers with ad hoc shell scripts whose output nobody pa
 gem "u954-infra-spec-checks"
 ```
 
-Until it is published on RubyGems, point the Gemfile at a release tag:
-`gem "u954-infra-spec-checks", git: "https://github.com/Trysac/u954-infra-spec-checks", tag: "v0.1.0"`. Requires Ruby 4.0 or newer. No
+Until it is published on RubyGems, point the Gemfile at the repository:
+`gem "u954-infra-spec-checks", git: "https://github.com/Trysac/u954-infra-spec-checks"`. Requires Ruby 4.0 or newer. No
 dependencies outside the Ruby standard library.
 
 ## Usage

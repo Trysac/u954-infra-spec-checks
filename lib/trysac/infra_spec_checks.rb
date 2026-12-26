@@ -5,8 +5,6 @@ require "open3"
 require "shellwords"
 
 require_relative "infra_spec_checks/version"
-require_relative "infra_spec_checks/blank_input_error"
-require_relative "infra_spec_checks/text"
 require_relative "infra_spec_checks/error"
 require_relative "infra_spec_checks/validate"
 require_relative "infra_spec_checks/result"
